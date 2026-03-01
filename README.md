@@ -1,3 +1,11 @@
+Frontend: React
+
+State management: useState
+
+Data storage: localStorage
+
+Features: Add, Delete, Filter tasks
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
